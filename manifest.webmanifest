@@ -1,0 +1,15 @@
+{
+  "name": "孔門男團：論語成語圖鑑",
+  "short_name": "孔門男團",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#1C0A22",
+  "theme_color": "#1C0A22",
+  "lang": "zh-Hant-TW",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
